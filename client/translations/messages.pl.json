@@ -128,5 +128,7 @@
     "admin_giftTab": "Podaruj subskrypcję",
     "show_admin_only": "Pokaż tylko prezenty od administratorów",
     "confirmCancel": "Czy chcesz anulować bezpłatną subskrypcję, która została Tobie udostępniona ?",
-    "yourPlanIs": "Twój plan: {0}"
+    "yourPlanIs": "Twój plan: {0}",
+    "removeCard": "Usuń metodę płatności",
+    "removeCardConfirm": "Zamierzasz usunąć swoją metodę płatności. Nie spowoduje to anulowania subskrypcji i będziesz mógł dodać nową metodę przed jej odnowieniem. Czy na pewno chcesz to zrobić?"
 }

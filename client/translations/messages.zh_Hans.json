@@ -121,12 +121,14 @@
     "admin_giftTab": "赠送订阅",
     "show_admin_only": "仅显示管理员礼品",
     "yourPlanIs": "您的计划：{0}",
-    "confirmCancel": "是否要取消与您共享的免费订阅？",
+    "confirmCancel": "您要取消与您共享的免费订阅吗？",
     "processing_success": "您的订阅已成功激活。感谢您的支持！",
     "quota_error": "您的订阅与此 CryptPad 实例上的存储限制不匹配。如果您的存储限制在接下来的一小时内没有自动更新，请联系支持人员。",
     "stripe_switch": "切换计划",
     "stripe_renew": "续订订阅",
     "mysub_used": "已使用：{0}（{1}%）",
     "add_contact": "选择联系人或团队以将其云盘添加到您的计划并共享存储。",
-    "goto_admin": "管理员"
+    "goto_admin": "管理员",
+    "removeCard": "移除支付方式",
+    "removeCardConfirm": "您即将移除您的支付方式。这不会取消您的订阅，您可以在续订之前添加新方式。您确定吗？"
 }

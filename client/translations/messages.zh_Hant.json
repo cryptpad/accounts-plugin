@@ -128,5 +128,7 @@
     "admin_giftTab": "贈送訂閱",
     "show_admin_only": "只顯示管理員贈送的訂閱",
     "confirmCancel": "你要取消與你共用的免費訂閱嗎？",
-    "yourPlanIs": "你的方案：{0}"
+    "yourPlanIs": "你的方案：{0}",
+    "removeCard": "移除付款方式",
+    "removeCardConfirm": "你即將移除付款方式。這不會取消訂閱，你可以在下次續約前新增其他付款方式。確定要移除嗎？"
 }
