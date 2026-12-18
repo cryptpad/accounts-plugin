@@ -285,6 +285,9 @@ define([
         const altBtn = (plan === "free" && !isRegister && loggedIn)
                 ? h('button.btn.btn-secondary', MyMessages.buttons_donate)
                 : undefined;
+        $(altBtn).click(() => {
+            return sfCommon.openURL('https://opencollective.com/cryptpad/contribute/');
+        });
 
         Util.onClickEnter($(mainBtn), () => {
             if (isMyPlan && !isRegister) {
